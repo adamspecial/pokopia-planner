@@ -2,23 +2,22 @@
 
 Compares `data.json` with Serebii's lists, so new and changed game data shows up. `tools/data_check.py` writes it, and GitHub runs it every week.
 
-Checked on 2026-12-09.
+Checked on 2026-12-16.
 
 | | Serebii | data.json | New on Serebii | Different |
 |---|---|---|---|---|
-| Items | 1854 | 1279 | 144 | 0 |
-| Materials | 60 | 77 | 0 | |
-| Pokémon | 374 | 372 | 0 | 0 |
-| Habitats | 274 | 257 | 0 | 50 |
+| Items | 1875 | 1279 | 163 | 0 |
+| Materials | 61 | 77 | 1 | |
+| Pokémon | 375 | 372 | 1 | 0 |
+| Habitats | 275 | 257 | 1 | 50 |
 
 ## Items
 
-Not compared: 333 music CDs, relics, slates, seeds, growth stages, dry or colour variants of items already here, and world clutter such as debris and deposits.
+Not compared: 335 music CDs, relics, slates, seeds, growth stages, dry or colour variants of items already here, and world clutter such as debris and deposits.
 
-### On Serebii, not in data.json (144)
+### On Serebii, not in data.json (163)
 
 - Industrial shelf (furniture)
-- Simple curtain (rod) (furniture)
 - Accessory case (furniture, Toy)
 - Sweet table (furniture, Toy)
 - Wall-mounted shelf (furniture)
@@ -48,17 +47,32 @@ Not compared: 333 music CDs, relics, slates, seeds, growth stages, dry or colour
 - Paper-chain wall decoration (misc, Decoration)
 - School handbag (misc, Decoration)
 - Butterfree doll (misc, Toy)
+- Special platter (misc, Decoration)
+- Decorated tree (misc, Toy)
+- Presents (misc, Toy)
+- Jukebox (misc, Toy)
+- Stocking (misc)
+- Delibird clock (misc, Toy)
+- Festive wall decoration (misc, Decoration)
 - Log seesaw (outdoor, Toy)
 - Snapshot stage A (outdoor)
 - Snapshot stage B (outdoor)
 - Super spectacular balloons (outdoor, Toy)
 - Big photo cutout board (outdoor, Toy)
 - Luminous heart (outdoor, Toy)
+- Ornamental Stantler (outdoor, Toy)
+- Sleigh (outdoor, Relaxation)
+- Countdown fireworks launcher (outdoor)
 - Sweet light (utilities, Decoration)
 - Studio light (lamp) (utilities, Decoration)
 - Studio light (pole) (utilities)
 - Studio light (tripod) (utilities)
 - Lovely flowers (nature)
+- Lovely flowers (pink) (nature)
+- Lovely flowers (white) (nature)
+- Lovely flowers (blue) (nature)
+- Lovely flowers (purple) (nature)
+- Simple curtain (rod) (buildings)
 - Big curtain (left) (buildings)
 - Big curtain (right) (buildings)
 - Big curtain (rod) (buildings)
@@ -75,9 +89,13 @@ Not compared: 333 music CDs, relics, slates, seeds, growth stages, dry or colour
 - Confectionery house kit (kits)
 - Fashion boutique kit (kits)
 - Pastel heart print (wallpaper) (other)
+- Heart print (wallpaper) (other)
 - Fairy-tale sky print (wallpaper) (other)
+- Neon pop print (wallpaper) (other)
+- Sweets print (wallpaper) (other)
 - Liepard print (wallpaper) (other)
 - Team Rocket print (wallpaper) (other)
+- Square Ditto print (wallpaper) (other)
 - Large lost stylish relic (other)
 - Heart sticker (other)
 - Star sticker (other)
@@ -95,6 +113,7 @@ Not compared: 333 music CDs, relics, slates, seeds, growth stages, dry or colour
 - Hyper Beam sticker (other)
 - Position marker (other)
 - Position marker (large) (other)
+- Snowflake party cooking pot (other)
 - Familiar hat 1 (accessories)
 - Familiar hat 2 (accessories)
 - Red hat (accessories)
@@ -125,7 +144,7 @@ Not compared: 333 music CDs, relics, slates, seeds, growth stages, dry or colour
 - Blue flower crown (accessories)
 - Purple flower crown (accessories)
 - Head leaf (accessories)
-- Hand towel (accessories)
+- Head towel (accessories)
 - Mossflower (accessories)
 - Professor's headpiece (accessories)
 - Dolloped-Up hairpiece (accessories)
@@ -162,6 +181,10 @@ Not compared: 333 music CDs, relics, slates, seeds, growth stages, dry or colour
 - Healing wings (accessories)
 - Black wings (accessories)
 
+### Materials on Serebii, not in data.json (1)
+
+- Smearguru's signature jam
+
 ### In data.json, not in Serebii's list (6)
 
 - Carrot field
@@ -173,7 +196,15 @@ Not compared: 333 music CDs, relics, slates, seeds, growth stages, dry or colour
 
 ## Pokémon
 
+### On Serebii, not in data.json (1)
+
+- Delibird (Event #015)
+
 ## Habitats
+
+### On Serebii, not in data.json (1)
+
+- E013 Present delivery
 
 ### Name differs (17)
 
