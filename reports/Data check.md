@@ -2,7 +2,7 @@
 
 Compares `data.json` with Serebii's lists, so new and changed game data shows up. `tools/data_check.py` writes it, and GitHub runs it every week.
 
-Checked on 2026-12-16.
+Checked on 2026-12-23.
 
 | | Serebii | data.json | New on Serebii | Different |
 |---|---|---|---|---|
@@ -19,7 +19,7 @@ Not compared: 335 music CDs, relics, slates, seeds, growth stages, dry or colour
 
 - Industrial shelf (furniture)
 - Accessory case (furniture, Toy)
-- Sweet table (furniture, Toy)
+- Sweet table (furniture)
 - Wall-mounted shelf (furniture)
 - Accessory display (furniture)
 - Sweet seat (furniture, Relaxation)
