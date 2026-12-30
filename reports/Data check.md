@@ -2,11 +2,11 @@
 
 Compares `data.json` with Serebii's lists, so new and changed game data shows up. `tools/data_check.py` writes it, and GitHub runs it every week.
 
-Checked on 2026-12-23.
+Checked on 2026-12-30.
 
 | | Serebii | data.json | New on Serebii | Different |
 |---|---|---|---|---|
-| Items | 1875 | 1279 | 163 | 0 |
+| Items | 1884 | 1279 | 172 | 0 |
 | Materials | 61 | 77 | 1 | |
 | Pokémon | 375 | 372 | 1 | 0 |
 | Habitats | 275 | 257 | 1 | 50 |
@@ -15,7 +15,7 @@ Checked on 2026-12-23.
 
 Not compared: 335 music CDs, relics, slates, seeds, growth stages, dry or colour variants of items already here, and world clutter such as debris and deposits.
 
-### On Serebii, not in data.json (163)
+### On Serebii, not in data.json (172)
 
 - Industrial shelf (furniture)
 - Accessory case (furniture, Toy)
@@ -54,6 +54,12 @@ Not compared: 335 music CDs, relics, slates, seeds, growth stages, dry or colour
 - Stocking (misc)
 - Delibird clock (misc, Toy)
 - Festive wall decoration (misc, Decoration)
+- Turntable (misc, Toy)
+- Sampler (misc, Toy)
+- Ditto balloon (misc, Toy)
+- Bubble blaster (misc, Toy)
+- Fire blaster (misc, Toy)
+- Confetti blaster (misc, Toy)
 - Log seesaw (outdoor, Toy)
 - Snapshot stage A (outdoor)
 - Snapshot stage B (outdoor)
@@ -63,10 +69,13 @@ Not compared: 335 music CDs, relics, slates, seeds, growth stages, dry or colour
 - Ornamental Stantler (outdoor, Toy)
 - Sleigh (outdoor, Relaxation)
 - Countdown fireworks launcher (outdoor)
+- Tiny stage (outdoor, Toy)
+- Ditto sign (outdoor, Toy)
 - Sweet light (utilities, Decoration)
 - Studio light (lamp) (utilities, Decoration)
 - Studio light (pole) (utilities)
 - Studio light (tripod) (utilities)
+- Ceiling spotlight (utilities, Decoration)
 - Lovely flowers (nature)
 - Lovely flowers (pink) (nature)
 - Lovely flowers (white) (nature)
